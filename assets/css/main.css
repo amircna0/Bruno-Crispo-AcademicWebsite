@@ -29,8 +29,7 @@ h1,h2,h3,h4,p{margin-top:0}
 /* first page title */
 .hero{display:grid;grid-template-columns:1fr 160px;gap:44px;align-items:center;padding:40px 0 28px}
 .hero h1{font-size:clamp(40px,6.4vw,60px);line-height:1.05;font-weight:700;letter-spacing:-.01em;margin-bottom:10px}
-.profile-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 16px;font:600 15px var(--sans)}
-.role{font-size:24px;line-height:1.3;font-weight:700;margin-bottom:4px}
+.profile-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 16px;font:600 15px var(--sans)}.role{font-size:24px;line-height:1.3;font-weight:700;margin-bottom:4px}
 .affil{margin-bottom:14px}
 .lead{max-width:600px;margin-bottom:0}
 .portrait{margin:0;justify-self:end}
@@ -113,19 +112,88 @@ h3{font-size:21px;line-height:1.3;font-weight:700;margin-bottom:5px}
 .footer{padding:24px 0 20px;font:12px var(--sans);margin-top:14px}
 .footinner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+/* ---- phones (up to 700px wide) -------------------------------------------------------
+   Calm single column: one tidy menu row, centred round photo first, sentence-case headings,
+   no wide-tracked capitals, generous spacing. Laptop and tablet layouts are not touched. */
 @media(max-width:700px){
-  .hero{grid-template-columns:1fr;gap:20px;padding:26px 0 22px}
-  .portrait{justify-self:start;order:2}
-  .portrait img{width:120px}
-  h2{font-size:20px}
-  h3{font-size:20px}
-  .typeblock h3{font-size:22px}
-  .role{font-size:21px}
-  .cols2{grid-template-columns:1fr}
-  .news li{grid-template-columns:1fr;gap:2px}
-  .sectionhead{flex-direction:column;align-items:flex-start;gap:4px}
+  html{scroll-padding-top:16px}
+  body{font-size:17px;line-height:1.6}
+
+  /* header: not sticky, brand above one evenly spaced menu row */
+  .top{position:static}
+  .nav{display:block;min-height:0;padding:20px 0 6px}
+  .brand{display:block;font-size:20px;margin-bottom:8px}
   .brand small{display:none}
-  .navlinks{gap:2px 16px}
+  .navlinks{display:flex;justify-content:space-between;gap:0 10px}
+  .navlinks a{font:500 15px var(--sans);letter-spacing:0;text-transform:none;padding:6px 0}
+  .navlinks a[aria-current=page]{font-weight:700;text-underline-offset:5px}
+
+  /* first page: photo, then centered name, role, affiliation and short intro (no links or keywords) */
+  .hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:26px 0 8px}
+  .portrait{order:-1;align-self:center;margin:0 0 20px}
+  .portrait img{width:128px;height:auto}
+  .hero > div{display:flex;flex-direction:column}
+  .hero h1{order:1;font-size:38px;line-height:1.1;margin-bottom:8px;text-align:center}
+  .hero > div{text-align:center}
+  .role{order:2;font-size:20px;margin-bottom:2px}
+  .affil{order:3;font-size:16px;margin-bottom:12px}
+  .profile-links{display:none}
+  .lead{order:5;max-width:none}
+  .keywords{display:none}
+
+  /* sections: sentence-case serif headings, link under the heading with room around it */
+  .section{padding:34px 0 4px}
+  h2{font:700 25px/1.2 var(--serif);letter-spacing:0;text-transform:none;margin-bottom:14px}
+  h3{font-size:19px}
+  .sectionhead{display:block;margin-bottom:14px}
+  .sectionhead h2{margin:0 0 6px}
+  .smalllink{font:500 15px var(--sans)}
+  .note{font-size:14px}
+
+  /* news: date line above the text, no capitals */
+  .news li{display:block;padding:10px 0}
+  .news .when{font:600 13.5px var(--sans);letter-spacing:.01em;text-transform:none;padding:0 0 3px}
+  .badge{font-size:11px;margin-bottom:3px}
+
+  .cols2{grid-template-columns:1fr;gap:18px}
+  .cols2 p{font-size:16px}
+  .topic{padding:6px 0}
+  .events{padding-left:18px}
+  .btnrow{margin:16px 0 4px}
+
+  /* selected publications: no numbers, small Conference/Journal label above each title */
+  .pubs{list-style:none;padding-left:0}
+  .pubs li{display:flex;flex-direction:column;margin:0 0 22px;padding-left:0}
+  .pubs .tt{order:-1;margin:0 0 3px;font-size:11px}
+  .pubs .ti{font-size:17px}
+  .pubs .au,.pubs .ve{font-size:15px}
+
+  /* publications page */
+  .pagehead{padding:24px 0 0}
+  .crumb{display:none}
+  .pagehead h1{font-size:34px}
+  .pubtools{display:block}
+  .pubtools input{width:100%;font-size:16px}
+  .pubtools .note{display:block;margin-top:8px}
+  .subnav{flex-direction:column;gap:6px;margin-top:6px;font:500 15px var(--sans)}
+  .typeblock{padding-top:22px}
+  .typeblock h3{font-size:22px}
+  .yearblock h4{font-size:14px;padding:12px 0 0}
+  .yearblock li{padding:8px 0}
+  .yearblock .ti{font-size:17px}
+  .yearblock .au,.yearblock .ve{font-size:14.5px}
+
+  /* mentorship */
+  .people li{padding:8px 0 8px 16px}
+  .people .nm{font-size:17px}
+
+  /* footer */
+  .footer{padding:30px 0 28px;font-size:13px}
+  .footinner{flex-direction:column;gap:4px}
+}
+@media(max-width:380px){
+  .navlinks a{font-size:14px}
+  .hero h1{font-size:34px}
 }
 @media print{
   .top,.pubtools,.btnrow,.subnav,.skip{display:none}
