@@ -59,6 +59,16 @@
     return (t || '').toLowerCase().replace(/<[^>]*>/g, '').replace(/[^a-z0-9]+/g, '');
   }
 
+  // Text prepared for searching: lower case, accents removed (Onarlıoğlu -> onarlioglu), punctuation
+  // turned into single spaces. Used for both the text of each publication and the words typed.
+  function fold(t) {
+    var s = String(t || '').toLowerCase();
+    if (s.normalize) { s = s.normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+    return s.replace(/ı/g, 'i').replace(/ø/g, 'o').replace(/ł/g, 'l').replace(/đ/g, 'd')
+      .replace(/ß/g, 'ss').replace(/æ/g, 'ae').replace(/œ/g, 'oe')
+      .replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+
   function showError() {
     statusEl.textContent = '';
     statusEl.appendChild(document.createTextNode('The live list could not be loaded right now. Please use '));
@@ -144,7 +154,7 @@
 
     var ve = venueText(w);
     if (ve) { li.appendChild(el('span', 've', ve)); }
-    li._search = (w.title + ' ' + names.join(' ') + ' ' + ve + ' ' + w.publication_year).toLowerCase();
+    li._search = ' ' + fold(w.title + ' ' + names.join(' ') + ' ' + ve + ' ' + w.publication_year) + ' ';
     return li;
   }
 
@@ -193,15 +203,20 @@
     updateCount();
   }
 
+  // Search: a publication matches when EVERY word typed appears somewhere in its title, authors, venue or
+  // year, in any order. Capitals, accents and punctuation are ignored, so "cache usenix 2020",
+  // "crispo oauth" or "onarlioglu" all work.
   function updateCount() {
-    var q = (searchEl.value || '').trim().toLowerCase();
+    if (!listEl.querySelector('.typeblock')) { return; }   // list not loaded yet: render() calls this again
+    var words = fold(searchEl.value).split(' ').filter(Boolean);
     var shown = 0;
     Array.prototype.forEach.call(listEl.querySelectorAll('.typeblock'), function (sec) {
       var secShown = 0;
       Array.prototype.forEach.call(sec.querySelectorAll('.yearblock'), function (yb) {
         var any = false;
         Array.prototype.forEach.call(yb.querySelectorAll('li'), function (li) {
-          var ok = !q || (li._search || '').indexOf(q) !== -1;
+          var hay = li._search || '';
+          var ok = words.every(function (wd) { return hay.indexOf(wd) !== -1; });
           li.hidden = !ok;
           if (ok) { any = true; secShown++; }
         });
@@ -213,10 +228,12 @@
       sec._navCount.textContent = '(' + secShown + ')';
       shown += secShown;
     });
-    countEl.textContent = shown + (shown === 1 ? ' publication' : ' publications') + (q ? ' match' : ' listed');
+    countEl.textContent = shown + (shown === 1 ? ' publication' : ' publications') + (words.length ? ' match' : ' listed');
+    statusEl.textContent = (words.length && !shown) ? 'No publication matches “' + searchEl.value.trim() + '”. Try fewer or different words.' : '';
   }
 
   searchEl.addEventListener('input', updateCount);
+  searchEl.addEventListener('search', updateCount);   // the little "x" in a search box
 
   fetchAll().then(function (works) {
     var cleaned = clean(works);

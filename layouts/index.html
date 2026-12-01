@@ -1,12 +1,11 @@
 {{ define "main" }}
-{{- $portrait := (resources.Get "media/bruno-crispo-portrait-v2.jpg").Resize "336x q85" -}}
+{{- $portrait := (resources.Get "media/bruno-crispo-portrait-v3.jpg").Fill "400x400 Center q88" -}}
 <section class="hero"><div>
 <h1>{{ site.Params.name }}</h1>
 <p class="profile-links"><a href="{{ site.Params.scholar }}" rel="noopener">Google Scholar ↗</a><a href="mailto:{{ site.Params.email }}">Email</a></p>
 <p class="role">{{ .Params.role }}</p>
-<p class="affil">{{ .Params.affiliation }}</p>
-<p class="lead">{{ .Params.lead }}</p></div>
-<figure class="portrait"><img src="{{ $portrait.RelPermalink }}" width="168" height="{{ div $portrait.Height 2 }}" alt="{{ site.Params.name }}" fetchpriority="high"></figure></section>
+<p class="affil">{{ .Params.affiliation }}</p></div>
+<figure class="portrait"><img src="{{ $portrait.RelPermalink }}" width="176" height="176" alt="{{ site.Params.name }}" fetchpriority="high"></figure></section>
 <ul class="keywords">{{ range .Params.keywords }}<li>{{ . }}</li>{{ end }}</ul>
 
 <section class="section" id="news"><div class="sectionhead"><h2>News</h2></div>
@@ -33,13 +32,12 @@
 {{ partial "selected-publications.html" . }}
 <div class="btnrow"><a class="button" href="{{ site.Params.scholar }}" rel="noopener">Google Scholar ↗</a></div></section>
 
-<section class="section" id="events"><div class="sectionhead"><h2>Scientific events</h2></div>
+<section class="section" id="events"><div class="sectionhead"><h2>Professional activities</h2></div>
 <ul class="events">
 {{- range site.Data.events }}
 <li><a href="{{ .url }}" rel="noopener">{{ .text }}</a></li>
 {{- end }}
-</ul>
-<p class="note">Events and committees listed on the original website (2021–2024).</p></section>
+</ul></section>
 
 {{- /* "Research projects" block: hidden on the home page. Set homeProjects = true in hugo.toml to show it again. The projects stay on the Research page. */ -}}
 {{ if site.Params.homeProjects }}

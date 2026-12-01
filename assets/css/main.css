@@ -1,39 +1,41 @@
-/* Bruno Crispo — plain academic style: white page, black text, nothing else.
-   No colours, no boxes, no decorative lines. Hierarchy comes from size, weight, italics and spacing only. */
+/* Bruno Crispo — plain academic style: white page, black text, blue links.
+   No boxes, no decorative lines. Hierarchy comes from size, weight, italics and spacing only.
+   The only colour on the site is the link blue: change --link below to change it everywhere. */
 :root{
   --serif:"Charter","Bitstream Charter","Sitka Text",Cambria,Georgia,"Times New Roman",serif;
   --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --link:#1a56db;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:#fff;color:#000;font:16px/1.65 var(--serif);-webkit-text-size-adjust:100%}
-a{color:#000;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible,input:focus-visible{outline:2px solid #000;outline-offset:3px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px;text-decoration:underline}
+input:focus-visible{outline:2px solid #000;outline-offset:3px}
 img{max-width:100%}
 h1,h2,h3,h4,p{margin-top:0}
 .skip{position:absolute;left:12px;top:-60px;background:#fff;color:#000;padding:8px 12px;z-index:30;border:1px solid #000}
 .skip:focus{top:8px}
 .wrap{width:min(900px,calc(100% - 40px));margin:auto}
 
-/* top bar */
+/* top bar: the menu only (menu links stay black; the current page is underlined) */
 .top{background:#fff;position:sticky;top:0;z-index:20}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:6px 24px;flex-wrap:wrap;min-height:60px;padding:6px 0}
-.brand{text-decoration:none;font-weight:700;font-size:22px;letter-spacing:.01em;white-space:nowrap}
-.brand small{font:italic 400 15px var(--serif);margin-left:12px}
+.nav{display:flex;align-items:center;min-height:60px;padding:6px 0}
 .navlinks{display:flex;flex-wrap:wrap;gap:2px 24px}
-.navlinks a{text-decoration:none;font:600 13.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 0}
+.navlinks a{color:#000;text-decoration:none;font:600 13.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 0}
 .navlinks a:hover{text-decoration:underline}
+.navlinks a:focus-visible{outline-color:#000}
 .navlinks a[aria-current=page]{font-weight:800;text-decoration:underline;text-underline-offset:6px}
 
 /* first page title */
-.hero{display:grid;grid-template-columns:1fr 160px;gap:44px;align-items:center;padding:40px 0 28px}
+.hero{display:grid;grid-template-columns:1fr 176px;gap:44px;align-items:center;padding:40px 0 28px}
 .hero h1{font-size:clamp(40px,6.4vw,60px);line-height:1.05;font-weight:700;letter-spacing:-.01em;margin-bottom:10px}
-.profile-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 16px;font:600 15px var(--sans)}.role{font-size:24px;line-height:1.3;font-weight:700;margin-bottom:4px}
-.affil{margin-bottom:14px}
-.lead{max-width:600px;margin-bottom:0}
+.profile-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 16px;font:600 15px var(--sans)}
+.role{font-size:24px;line-height:1.3;font-weight:700;margin-bottom:4px}
+.affil{margin-bottom:0}
 .portrait{margin:0;justify-self:end}
-.portrait img{display:block;width:160px;height:auto}
+.portrait img{display:block;width:176px;height:176px;border-radius:50%;object-fit:cover}
 .keywords{padding:6px 0;margin:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 24px;font:600 12.5px var(--sans);text-transform:uppercase;letter-spacing:.08em}
 
 /* sections */
@@ -67,7 +69,6 @@ h3{font-size:21px;line-height:1.3;font-weight:700;margin-bottom:5px}
 /* page headings */
 .pagehead{padding:36px 0 6px}
 .pagehead h1{font-size:clamp(38px,6vw,54px);font-weight:700;line-height:1.1;letter-spacing:-.01em;margin:0}
-.crumb{font:600 12.5px var(--sans);margin-bottom:10px;text-transform:uppercase;letter-spacing:.08em}
 .bodycontent{padding-bottom:30px}
 
 /* publications */
@@ -77,7 +78,6 @@ h3{font-size:21px;line-height:1.3;font-weight:700;margin-bottom:5px}
 .pubs li{margin:0 0 16px;padding-left:2px}
 .pubs .ti{font-weight:700;font-size:18px;line-height:1.4}
 .pubs .au,.pubs .ve{display:block;font-size:15px}
-.pubs .tt{font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;margin-left:8px;white-space:nowrap}
 .pubtools{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:8px 0 6px}
 .pubtools input{font:15px var(--sans);padding:8px 11px;border:1px solid #000;border-radius:0;width:min(360px,100%);background:#fff;color:#000}
 .pubtools input::placeholder{color:#000;opacity:1;font-style:italic}
@@ -119,26 +119,22 @@ h3{font-size:21px;line-height:1.3;font-weight:700;margin-bottom:5px}
   html{scroll-padding-top:16px}
   body{font-size:17px;line-height:1.6}
 
-  /* header: not sticky, brand above one evenly spaced menu row */
+  /* header: not sticky, one evenly spaced menu row */
   .top{position:static}
   .nav{display:block;min-height:0;padding:20px 0 6px}
-  .brand{display:block;font-size:20px;margin-bottom:8px}
-  .brand small{display:none}
   .navlinks{display:flex;justify-content:space-between;gap:0 10px}
   .navlinks a{font:500 15px var(--sans);letter-spacing:0;text-transform:none;padding:6px 0}
   .navlinks a[aria-current=page]{font-weight:700;text-underline-offset:5px}
 
-  /* first page: photo, then centered name, role, affiliation and short intro (no links or keywords) */
+  /* first page: round photo in the centre, then centered name, role and affiliation (no links or keywords) */
   .hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:26px 0 8px}
   .portrait{order:-1;align-self:center;margin:0 0 20px}
-  .portrait img{width:128px;height:auto}
-  .hero > div{display:flex;flex-direction:column}
-  .hero h1{order:1;font-size:38px;line-height:1.1;margin-bottom:8px;text-align:center}
-  .hero > div{text-align:center}
+  .portrait img{width:140px;height:140px}
+  .hero > div{display:flex;flex-direction:column;text-align:center}
+  .hero h1{order:1;font-size:38px;line-height:1.1;margin-bottom:8px}
   .role{order:2;font-size:20px;margin-bottom:2px}
   .affil{order:3;font-size:16px;margin-bottom:12px}
   .profile-links{display:none}
-  .lead{order:5;max-width:none}
   .keywords{display:none}
 
   /* sections: sentence-case serif headings, link under the heading with room around it */
@@ -161,16 +157,14 @@ h3{font-size:21px;line-height:1.3;font-weight:700;margin-bottom:5px}
   .events{padding-left:18px}
   .btnrow{margin:16px 0 4px}
 
-  /* selected publications: no numbers, small Conference/Journal label above each title */
+  /* selected publications: no numbers */
   .pubs{list-style:none;padding-left:0}
-  .pubs li{display:flex;flex-direction:column;margin:0 0 22px;padding-left:0}
-  .pubs .tt{order:-1;margin:0 0 3px;font-size:11px}
+  .pubs li{margin:0 0 22px;padding-left:0}
   .pubs .ti{font-size:17px}
   .pubs .au,.pubs .ve{font-size:15px}
 
   /* publications page */
   .pagehead{padding:24px 0 0}
-  .crumb{display:none}
   .pagehead h1{font-size:34px}
   .pubtools{display:block}
   .pubtools input{width:100%;font-size:16px}
@@ -199,4 +193,5 @@ h3{font-size:21px;line-height:1.3;font-weight:700;margin-bottom:5px}
   .top,.pubtools,.btnrow,.subnav,.skip{display:none}
   .wrap{width:100%}
   body{font-size:12pt}
+  a{color:#000;text-decoration:underline}
 }

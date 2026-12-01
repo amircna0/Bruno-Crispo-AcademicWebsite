@@ -7,11 +7,11 @@ Computer Science, University of Trento), migrated from the original page at
 ## What's on the site
 
 - **Home** – profile with a Google Scholar link, news with a pinned open-positions notice, research
-  interests, selected publications, scientific events and contact details. (The "Research projects"
+  interests, selected publications, professional activities and contact details. (The "Research projects"
   block is hidden here; the projects stay on the Research page.)
 - **Research** – research interests (web security, IoT security, behavioural biometrics, adversarial
   learning, mobile security) and funded projects.
-- **Publications** – a curated list of selected papers (each labelled Conference or Journal), plus the
+- **Publications** – a curated list of selected papers, plus the
   full list built live from [OpenAlex](https://openalex.org/) each time the page loads. The full list is
   split into Conference papers, Journal articles, Books and book chapters, Preprints and Other
   publications, with search. Google Scholar is the fallback.

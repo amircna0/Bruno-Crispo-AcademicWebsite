@@ -8,6 +8,38 @@
     [Send an email](mailto:bruno.crispo@unitn.it). Bruno Crispo is always looking for good candidates for PhD,
     junior or senior researcher positions, and also as a professor.
 
+- when: "Apr 2018 · WWW"
+  text: >-
+    [Large-Scale Analysis of Style Injection by Relative Path Overwrite](https://doi.org/10.1145/3178876.3186090),
+    joint work with Sajjad Arshad, Seyed Ali Mirheidari, Tobias Lauinger, Engin Kirda and William Robertson,
+    was published at [The Web Conference 2018 (WWW)](https://www2018.thewebconf.org/) in Lyon, France, pp. 237–246.
+
+- when: "Jan 2025 · OAuth RFC 9700"
+  text: >-
+    Our 2023 ACSAC research,
+    [OAuth 2.0 Redirect URI Validation Falls Short, Literally](https://doi.org/10.1145/3627106.3627140),
+    has been acknowledged by the OAuth standards community, resulting in an update to the
+    [RFC 9700 standard, “Best Current Practice for OAuth 2.0 Security”](https://www.rfc-editor.org/rfc/rfc9700.html),
+    clarifying the security requirement around OAuth URI validation, published in January 2025.
+
+- when: "Mar 2020 · WhiteHat Security"
+  text: >-
+    Our research (USENIX) paper introducing novel web hacking techniques has been listed as one of the
+    [Top 10 Application Vulnerabilities of 2019](https://www.whitehatsec.com/blog/top-10-application-vulnerabilities-of-2019/)
+    by WhiteHat Security, March 2020.
+
+- when: "Feb 2020 · PortSwigger"
+  text: >-
+    Our research [Cached and Confused](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
+    led to an award as the
+    [Top Web Hacking Technique of 2019](https://portswigger.net/research/top-10-web-hacking-techniques-of-2019)
+    by hacking community and PortSwigger panel votes, February 2020.
+
+- when: "2020 · Pwnie Awards"
+  text: >-
+    Our USENIX paper [Cached and Confused: Web Cache Deception in the Wild](https://pwnies.com/web-cache-deception-in-the-wild/)
+    was nominated for the Most Innovative Research Pwnie Award 2020.
+
 - when: "Jan 2024 · Event"
   text: >-
     The seventh [NeCS PhD Winter School](https://necs-winterschool.disi.unitn.it/) takes place in Cortina

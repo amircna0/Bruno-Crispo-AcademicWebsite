@@ -36,9 +36,8 @@ former:
     dissertation: "Software-based Trusted Computing Architecture for Resource-constrained Internet of Things Devices"
   - name: "Seyed Ali Mirheidari"
     year: 2020
-    employer: "Splunk"
-    url: "https://www.usenix.org/conference/usenixsecurity22/presentation/mirheidari"
-    unconfirmed: true
+    employer: "Apple"
+    url: "https://www.apple.com/"
     dissertation: "Confused by Path: Analysis of Path Confusion-Based Attacks"
   - name: "Sandeep Gupta"
     year: 2020
