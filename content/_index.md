@@ -1,7 +1,7 @@
 ---
 title: "Bruno Crispo — Security Research"
-role: "Professor of Computer Science"
-affiliation: "Department of Information Engineering and Computer Science (DISI), University of Trento, Italy"
+role: "Professor at the Department of Computer Science and Information Engineering (DISI)"
+affiliation: "University of Trento"
 keywords:
   - Web security
   - Systems security

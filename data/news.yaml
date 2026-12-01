@@ -12,7 +12,7 @@
   text: >-
     [Large-Scale Analysis of Style Injection by Relative Path Overwrite](https://doi.org/10.1145/3178876.3186090),
     joint work with Sajjad Arshad, Seyed Ali Mirheidari, Tobias Lauinger, Engin Kirda and William Robertson,
-    was published at [The Web Conference 2018 (WWW)](https://www2018.thewebconf.org/) in Lyon, France, pp. 237–246.
+    was published at [The Web Conference 2018 (WWW)](https://archives.iw3c2.org/www2018/program/security-and-privacy) in Lyon, France, pp. 237–246.
 
 - when: "Jan 2025 · OAuth RFC 9700"
   text: >-
@@ -24,8 +24,10 @@
 
 - when: "Mar 2020 · WhiteHat Security"
   text: >-
-    Our research (USENIX) paper introducing novel web hacking techniques has been listed as one of the
-    [Top 10 Application Vulnerabilities of 2019](https://www.whitehatsec.com/blog/top-10-application-vulnerabilities-of-2019/)
+    Our USENIX Security paper introducing novel web hacking techniques,
+    [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari),
+    has been listed as one of the
+    [Top 10 Application Vulnerabilities of 2019](https://web.archive.org/web/20220518025325/https://www.whitehatsec.com/blog/top-10-application-vulnerabilities-of-2019/)
     by WhiteHat Security, March 2020.
 
 - when: "Feb 2020 · PortSwigger"

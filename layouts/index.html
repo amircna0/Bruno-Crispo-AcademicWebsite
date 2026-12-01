@@ -4,7 +4,9 @@
 <h1>{{ site.Params.name }}</h1>
 <p class="profile-links"><a href="{{ site.Params.scholar }}" rel="noopener">Google Scholar ↗</a><a href="mailto:{{ site.Params.email }}">Email</a></p>
 <p class="role">{{ .Params.role }}</p>
-<p class="affil">{{ .Params.affiliation }}</p></div>
+<p class="affil">{{ .Params.affiliation }}<br>{{ site.Params.contact.address }}<br>
+Telephone: {{ site.Params.contact.phone }}<br>Fax: {{ site.Params.contact.fax }}<br>
+E-mail: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p></div>
 <figure class="portrait"><img src="{{ $portrait.RelPermalink }}" width="176" height="176" alt="{{ site.Params.name }}" fetchpriority="high"></figure></section>
 <ul class="keywords">{{ range .Params.keywords }}<li>{{ . }}</li>{{ end }}</ul>
 
