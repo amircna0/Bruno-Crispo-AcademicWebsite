@@ -11,6 +11,21 @@
     [Send an email](mailto:bruno.crispo@unitn.it). Bruno Crispo is always looking for good candidates for PhD,
     junior or senior researcher positions, and also as a professor.
 
+- date: "2026-12-07"
+  when: "Dec 2026 · ACSAC"
+  text: >-
+    Our paper “When POST Becomes GET: Investigating HTTP Method Interchangeability and Its Security Implications”
+    has been accepted at the [Annual Computer Security Applications Conference (ACSAC 2026)](https://www.acsac.org/2026/program/papers/),
+    Los Angeles, USA, 7–11 December 2026.
+
+- date: "2026-11-15"
+  when: "Nov 2026 · ACM CCS"
+  text: >-
+    Two papers at the [ACM Conference on Computer and Communications Security (CCS 2026)](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html),
+    The Hague, The Netherlands, 15–19 November 2026:
+    [N00B: Bounds Checking for the Masses](https://doi.org/10.1145/3830454.3832664) and
+    [Mitigating Code Injection Attacks on Modern GPUs](https://doi.org/10.1145/3830454.3832680).
+
 - date: "2025-01"
   when: "Jan 2025 · OAuth RFC 9700"
   text: >-
@@ -86,3 +101,40 @@
     Our paper [Large-Scale Analysis of Style Injection by Relative Path Overwrite](https://doi.org/10.1145/3178876.3186090)
     received an **Honorable Mention** at
     [The Web Conference 2018 (WWW)](https://archives.iw3c2.org/www2018/program/security-and-privacy), Lyon, France.
+
+- date: "2022-08"
+  when: "Aug 2022 · USENIX Security"
+  text: >-
+    Two papers at the [USENIX Security Symposium 2022](https://www.usenix.org/conference/usenixsecurity22):
+    [Web Cache Deception Escalates!](https://www.usenix.org/conference/usenixsecurity22/presentation/mirheidari) and
+    [PISTIS: Trusted Computing Architecture for Low-end Embedded Systems](https://www.usenix.org/conference/usenixsecurity22/presentation/grisafi).
+
+- date: "2020-12"
+  when: "Dec 2020 · ACSAC"
+  text: >-
+    Our paper [Verify&Revive: Secure Detection and Recovery of Compromised Low-end Embedded Devices](https://doi.org/10.1145/3427228.3427253)
+    was published at the Annual Computer Security Applications Conference (ACSAC 2020).
+
+- date: "2020-08-01"
+  when: "Aug 2020 · USENIX Security"
+  text: >-
+    Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
+    was published at the [USENIX Security Symposium 2020](https://www.usenix.org/conference/usenixsecurity20).
+
+- date: "2014-12"
+  when: "Dec 2014 · ACSAC"
+  text: >-
+    Our paper [Less is More: Cipher-Suite Negotiation for DNSSEC](https://doi.org/10.1145/2664243.2664283)
+    was published at the Annual Computer Security Applications Conference (ACSAC 2014).
+
+- date: "2007-12"
+  when: "Dec 2007 · ACSAC"
+  text: >-
+    Our paper [Extending the Java Virtual Machine to Enforce Fine-Grained Security Policies in Mobile Devices](https://doi.org/10.1109/acsac.2007.36)
+    was published at the Annual Computer Security Applications Conference (ACSAC 2007).
+
+- date: "1997-04"
+  when: "Apr 1997 · ACM CCS"
+  text: >-
+    Our paper [Proactive Password Checking with Decision Trees](https://doi.org/10.1145/266420.266437)
+    was published at the ACM Conference on Computer and Communications Security (CCS 1997).

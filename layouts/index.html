@@ -37,7 +37,7 @@
 <section class="section" id="events"><div class="sectionhead"><h2>Professional activities</h2></div>
 <ul class="events">
 {{- range site.Data.events }}
-<li><a href="{{ .url }}" rel="noopener">{{ .text }}</a></li>
+<li><strong>{{ .role }}</strong>, {{ .name }}: {{ range $i, $y := .years }}{{ if $i }}, {{ end }}<a href="{{ $y.url }}" rel="noopener">{{ $y.year }}</a>{{ end }}</li>
 {{- end }}
 </ul></section>
 

@@ -1,16 +1,40 @@
-# PROFESSIONAL ACTIVITIES (home page) — committees and events, newest first.
-# Programme committee entries were checked against the conference websites / proceedings front matter.
-- text: "Programme Committee, USENIX Security 2025"
-  url: "https://www.usenix.org/conference/usenixsecurity25/"
-- text: "General Chair, 7th International NeCS Winter PhD School, Cortina, 8–12 January 2024"
-  url: "https://necs-winterschool.disi.unitn.it/"
-- text: "Programme Committee, The Web Conference 2024"
-  url: "https://www2024.thewebconf.org/"
-- text: "Programme Committee, ESORICS 2024"
-  url: "https://esorics2024.org/"
-- text: "Programme Committee, ACM CODASPY 2024"
-  url: "https://www.codaspy.org/2024/"
-- text: "Programme Committee, USENIX Security 2022"
-  url: "https://www.usenix.org/conference/usenixsecurity22/"
-- text: "Programme Committee, USENIX Security 2021"
-  url: "https://www.usenix.org/conference/usenixsecurity21/"
+# PROFESSIONAL ACTIVITIES (home page) — chair roles first, then programme committees.
+# One line per conference: add a year to "years" (newest last) instead of adding a new line.
+# Checked against the conference websites (committee pages) in December 2026.
+#   role:  Track Co-Chair / General Chair / Programme Committee ...
+#   name:  the conference
+#   years: each year links to that edition's page
+- role: "Track Co-Chair (Security, Privacy and Trust)"
+  name: "The Web Conference (WWW)"
+  years:
+    - { year: 2020, url: "https://www2020.thewebconf.org/security" }
+
+- role: "General Chair"
+  name: "International NeCS PhD Winter School (7th edition, Cortina)"
+  years:
+    - { year: 2024, url: "https://necs-winterschool.disi.unitn.it/" }
+
+- role: "Programme Committee"
+  name: "USENIX Security Symposium"
+  years:
+    - { year: 2021, url: "https://www.usenix.org/conference/usenixsecurity21/" }
+    - { year: 2022, url: "https://www.usenix.org/conference/usenixsecurity22/" }
+    - { year: 2025, url: "https://www.usenix.org/conference/usenixsecurity25/" }
+
+- role: "Programme Committee"
+  name: "The Web Conference (WWW)"
+  years:
+    - { year: 2019, url: "https://web.archive.org/web/20201029040238/http://www2019.thewebconf.org/research-track/security-privacy-and-trust" }
+    - { year: 2024, url: "https://www2024.thewebconf.org/" }
+
+- role: "Programme Committee"
+  name: "ESORICS"
+  years:
+    - { year: 2024, url: "https://esorics2024.org/" }
+
+- role: "Programme Committee"
+  name: "ACM CODASPY"
+  years:
+    - { year: 2024, url: "https://www.codaspy.org/2024/program-committee.html" }
+    - { year: 2026, url: "https://www.codaspy.org/2026/program-committee.html" }
+    - { year: 2027, url: "https://www.codaspy.org/2027/program-committee.html" }
