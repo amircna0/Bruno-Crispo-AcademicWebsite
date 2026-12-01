@@ -10,7 +10,8 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-{{ partial "header.html" . }}
+{{- /* the home page shows the menu above the News section instead (layouts/index.html) */ -}}
+{{ if not .IsHome }}{{ partial "header.html" . }}{{ end }}
 <main id="main" class="wrap">
 {{ block "main" . }}{{ end }}
 </main>

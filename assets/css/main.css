@@ -21,8 +21,9 @@ h1,h2,h3,h4,p{margin-top:0}
 
 /* top bar: the menu only (menu links stay black; the current page is underlined) */
 .top{background:#fff;position:sticky;top:0;z-index:20}
-.nav{display:flex;align-items:center;min-height:60px;padding:6px 0}
-.navlinks{display:flex;flex-wrap:wrap;gap:2px 24px}
+.nav{display:flex;justify-content:center;align-items:center;min-height:60px;padding:6px 0}
+.navlinks{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 24px}
+.homenav{padding:20px 0 0}
 .navlinks a{color:#000;text-decoration:none;font:600 13.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:6px 0}
 .navlinks a:hover{text-decoration:underline}
 .navlinks a:focus-visible{outline-color:#000}
