@@ -15,6 +15,10 @@
  *   openalexAuthor -> data-author, scholar -> data-scholar, openalexHide -> data-hide
  * To hide a wrongly attributed record, add its OpenAlex id (e.g. "W1234567890") to openalexHide in hugo.toml.
  * If OpenAlex cannot be reached, the page falls back to a link to Google Scholar.
+ *
+ * data/selected_publications.yaml (data-selected) is trusted over OpenAlex: when a selected paper is in
+ * OpenAlex its venue is corrected (e.g. a USENIX paper that OpenAlex only knows as an arXiv preprint),
+ * and when it is missing from OpenAlex it is added to the list.
  */
 (function () {
   'use strict';
@@ -38,6 +42,8 @@
   var AUTHOR_ID = root.getAttribute('data-author');
   var SCHOLAR = root.getAttribute('data-scholar');
   var HIDE = (root.getAttribute('data-hide') || '').split(',').filter(Boolean);
+  var SELECTED = [];
+  try { SELECTED = JSON.parse(root.getAttribute('data-selected') || '[]') || []; } catch (e) { SELECTED = []; }
   var statusEl = document.getElementById('live-status');
   var listEl = document.getElementById('live-list');
   var searchEl = document.getElementById('live-search');
@@ -120,10 +126,45 @@
       // keep one record per title, preferring the one with the clearest venue (a preprint is the weakest)
       if (!cur || RANK[w._kind] > RANK[cur._kind]) { best[k] = w; }
     });
+    // papers from data/selected_publications.yaml: correct the venue, or add the paper if OpenAlex lacks it
+    SELECTED.forEach(function (s) {
+      if (!s || !s.title) { return; }
+      var k = norm(s.title);
+      var venue = s.venue || '';
+      var kind = /journal|transactions/i.test(venue) ? 'journal' : 'conference';
+      var y = (venue.match(/\b(19|20)\d{2}\b/) || [])[0];
+      var w = best[k];
+      if (!w) {
+        if (!y) { return; }
+        w = best[k] = { title: s.title, publication_year: +y, authorships: [], doi: s.url };
+        w._names = String(s.authors || '').replace(/\*/g, '').split(/\s*,\s*/).filter(Boolean);
+      }
+      w._kind = kind;
+      w._venue = venue.replace(/,\s*(19|20)\d{2}\b.*$/, '');   // the year is already the group heading
+      if (y) { w.publication_year = +y; }
+      if (!safeUrl(w.doi) && safeUrl(s.url)) { w.doi = s.url; }
+    });
     return Object.keys(best).map(function (k) { return best[k]; });
   }
 
+  // Short names people type for the main venues, added to the searchable text.
+  function venueAliases(v) {
+    var a = [];
+    if (/asia.*computer and communications security/i.test(v)) { a.push('asiaccs asia ccs'); }
+    else if (/computer and communications security/i.test(v)) { a.push('ccs'); }
+    if (/computer security applications/i.test(v)) { a.push('acsac'); }
+    if (/world wide web|web conference/i.test(v)) { a.push('www thewebconf web conference'); }
+    if (/usenix/i.test(v)) { a.push('usenix'); }
+    if (/network and distributed system security/i.test(v)) { a.push('ndss'); }
+    if (/symposium on security and privacy/i.test(v)) { a.push('ieee s&p oakland'); }
+    if (/research in attacks, intrusions/i.test(v)) { a.push('raid'); }
+    if (/dependable systems and networks/i.test(v)) { a.push('dsn'); }
+    if (/european symposium on research in computer security/i.test(v)) { a.push('esorics'); }
+    return a.join(' ');
+  }
+
   function venueText(w) {
+    if (w._venue) { return w._venue; }
     var loc = w.primary_location || {};
     var v = loc.source && loc.source.display_name ? loc.source.display_name : '';
     if (/^arxiv/i.test(v)) { v = 'arXiv'; }
@@ -142,7 +183,7 @@
     if (link) { title.href = link; title.rel = 'noopener'; }
     li.appendChild(title);
 
-    var names = (w.authorships || []).map(function (a) { return a.author && a.author.display_name; }).filter(Boolean);
+    var names = w._names || (w.authorships || []).map(function (a) { return a.author && a.author.display_name; }).filter(Boolean);
     var au = el('span', 'au');
     var shown = names.slice(0, MAX_AUTHORS);
     shown.forEach(function (n, i) {
@@ -154,7 +195,9 @@
 
     var ve = venueText(w);
     if (ve) { li.appendChild(el('span', 've', ve)); }
-    li._search = ' ' + fold(w.title + ' ' + names.join(' ') + ' ' + ve + ' ' + w.publication_year) + ' ';
+    var sec = SECTIONS.filter(function (s) { return s.key === w._kind; })[0];
+    li._search = ' ' + fold(w.title + ' ' + names.join(' ') + ' ' + ve + ' ' + venueAliases(ve) + ' ' +
+      w.publication_year + ' ' + (sec ? sec.title : '')) + ' ';
     return li;
   }
 
@@ -234,6 +277,8 @@
 
   searchEl.addEventListener('input', updateCount);
   searchEl.addEventListener('search', updateCount);   // the little "x" in a search box
+  // phones: the Search/Enter key closes the keyboard so the results can be seen
+  searchEl.addEventListener('keydown', function (e) { if (e.key === 'Enter') { searchEl.blur(); } });
 
   fetchAll().then(function (works) {
     var cleaned = clean(works);

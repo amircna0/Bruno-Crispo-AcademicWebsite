@@ -2,11 +2,9 @@
 {{- $portrait := (resources.Get "media/bruno-crispo-portrait-v3.jpg").Fill "400x400 Center q88" -}}
 <section class="hero"><div>
 <h1>{{ site.Params.name }}</h1>
-<p class="profile-links"><a href="{{ site.Params.scholar }}" rel="noopener">Google Scholar ↗</a><a href="mailto:{{ site.Params.email }}">Email</a></p>
 <p class="role">{{ .Params.role }}</p>
-<p class="affil">{{ .Params.affiliation }}<br>{{ site.Params.contact.address }}<br>
-Telephone: {{ site.Params.contact.phone }}<br>Fax: {{ site.Params.contact.fax }}<br>
-E-mail: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p></div>
+<p class="affil">{{ .Params.affiliation }}</p>
+<p class="profile-links"><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a><a href="{{ site.Params.scholar }}" rel="noopener">Google Scholar ↗</a></p></div>
 <figure class="portrait"><img src="{{ $portrait.RelPermalink }}" width="176" height="176" alt="{{ site.Params.name }}" fetchpriority="high"></figure></section>
 <ul class="keywords">{{ range .Params.keywords }}<li>{{ . }}</li>{{ end }}</ul>
 
@@ -14,14 +12,19 @@ E-mail: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
 
 <section class="section" id="news"><div class="sectionhead"><h2>News</h2></div>
 <ul class="news">
-{{- range site.Data.news }}
-{{- if .pinned }}
+{{- /* pinned items first, then the rest sorted by their "date" field, newest first */ -}}
+{{- range where site.Data.news "pinned" true }}
 <li class="pinned"><div class="when"><span class="badge">PINNED</span><br>{{ .when }}</div><p>{{ .text | markdownify }}</p></li>
-{{- else }}
+{{- end }}
+{{- range sort (where site.Data.news "pinned" "!=" true) "date" "desc" }}
 <li><div class="when">{{ .when }}</div><p>{{ .text | markdownify }}</p></li>
 {{- end }}
-{{- end }}
 </ul></section>
+
+<section class="section" id="papers"><div class="sectionhead"><h2>Selected publications</h2>
+<a class="smalllink" href="{{ "publications/" | relURL }}">All publications →</a></div>
+{{ partial "selected-publications.html" . }}
+<div class="btnrow"><a class="button" href="{{ site.Params.scholar }}" rel="noopener">Google Scholar ↗</a></div></section>
 
 <section class="section" id="research"><div class="sectionhead"><h2>Research interests</h2>
 <a class="smalllink" href="{{ "research/" | relURL }}">Details and projects →</a></div>
@@ -30,11 +33,6 @@ E-mail: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
 <article><h3>{{ .title }}</h3><p>{{ .short }}</p></article>
 {{- end }}
 </div></section>
-
-<section class="section" id="papers"><div class="sectionhead"><h2>Selected publications</h2>
-<a class="smalllink" href="{{ "publications/" | relURL }}">All publications →</a></div>
-{{ partial "selected-publications.html" . }}
-<div class="btnrow"><a class="button" href="{{ site.Params.scholar }}" rel="noopener">Google Scholar ↗</a></div></section>
 
 <section class="section" id="events"><div class="sectionhead"><h2>Professional activities</h2></div>
 <ul class="events">

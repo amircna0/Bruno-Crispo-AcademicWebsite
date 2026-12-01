@@ -9,8 +9,8 @@
 {{ partial "selected-publications.html" . }}</section>
 
 <section class="section" id="all"><h2>All publications</h2>
-<div id="live-pubs" data-author="{{ site.Params.openalexAuthor }}" data-scholar="{{ site.Params.scholar }}" data-hide="{{ delimit site.Params.openalexHide "," }}">
-<div class="pubtools"><input id="live-search" type="search" placeholder="Search title, author, venue or year" aria-label="Search publications"><span id="live-count" class="note" aria-live="polite"></span></div>
+<div id="live-pubs" data-author="{{ site.Params.openalexAuthor }}" data-scholar="{{ site.Params.scholar }}" data-hide="{{ delimit site.Params.openalexHide "," }}" data-selected="{{ site.Data.selected_publications | jsonify }}">
+<div class="pubtools"><input id="live-search" type="search" placeholder="Search title, author, venue or year" aria-label="Search publications" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search"><span id="live-count" class="note" aria-live="polite"></span></div>
 <nav id="live-nav" class="subnav" aria-label="Publication types"></nav>
 <p id="live-status" class="status" role="status">Loading publications…</p>
 <div id="live-list"></div></div>
