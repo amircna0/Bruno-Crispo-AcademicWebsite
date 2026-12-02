@@ -21,10 +21,10 @@
 - date: "2026-11-15"
   when: "Nov 2026 · ACM CCS"
   text: >-
-    Two papers at the [ACM Conference on Computer and Communications Security (CCS 2026)](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html),
-    The Hague, The Netherlands, 15–19 November 2026:
-    [N00B: Bounds Checking for the Masses](https://doi.org/10.1145/3830454.3832664) and
-    [Mitigating Code Injection Attacks on Modern GPUs](https://doi.org/10.1145/3830454.3832680).
+    Our papers [N00B: Bounds Checking for the Masses](https://doi.org/10.1145/3830454.3832664) and
+    [Mitigating Code Injection Attacks on Modern GPUs](https://doi.org/10.1145/3830454.3832680)
+    have been published in the proceedings of the
+    [ACM Conference on Computer and Communications Security (CCS 2026)](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html).
 
 - date: "2025-01"
   when: "Jan 2025 · OAuth RFC 9700"
@@ -45,7 +45,7 @@
 - date: "2024-01-08"
   when: "Jan 2024 · Event"
   text: >-
-    The seventh [NeCS PhD Winter School](https://necs-winterschool.disi.unitn.it/) takes place in Cortina
+    The seventh [NeCS PhD Winter School](https://necs-winterschool.disi.unitn.it/) takes place
     from 8 to 12 January 2024, with a prestigious list of speakers.
 
 - date: "2023-12"
@@ -70,7 +70,7 @@
   text: >-
     [Security Embedded](https://www.securityembedded.it/) has been founded: an innovative startup offering
     services and products for IIoT and OT security, showcased at
-    [Prototypes for Humanity](https://www.prototypesforhumanity.com/) in Dubai in November 2022.
+    [Prototypes for Humanity](https://www.prototypesforhumanity.com/) in November 2022.
 
 - date: "2020-08"
   when: "Aug 2020 · Pwnie Awards"
@@ -100,7 +100,7 @@
   text: >-
     Our paper [Large-Scale Analysis of Style Injection by Relative Path Overwrite](https://doi.org/10.1145/3178876.3186090)
     received an **Honorable Mention** at
-    [The Web Conference 2018 (WWW)](https://archives.iw3c2.org/www2018/program/security-and-privacy), Lyon, France.
+    [The Web Conference 2018 (WWW)](https://archives.iw3c2.org/www2018/program/security-and-privacy).
 
 - date: "2022-08"
   when: "Aug 2022 · USENIX Security"
@@ -120,18 +120,6 @@
   text: >-
     Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
     was published at the [USENIX Security Symposium 2020](https://www.usenix.org/conference/usenixsecurity20).
-
-- date: "2014-12"
-  when: "Dec 2014 · ACSAC"
-  text: >-
-    Our paper [Less is More: Cipher-Suite Negotiation for DNSSEC](https://doi.org/10.1145/2664243.2664283)
-    was published at the Annual Computer Security Applications Conference (ACSAC 2014).
-
-- date: "2007-12"
-  when: "Dec 2007 · ACSAC"
-  text: >-
-    Our paper [Extending the Java Virtual Machine to Enforce Fine-Grained Security Policies in Mobile Devices](https://doi.org/10.1109/acsac.2007.36)
-    was published at the Annual Computer Security Applications Conference (ACSAC 2007).
 
 - date: "1997-04"
   when: "Apr 1997 · ACM CCS"

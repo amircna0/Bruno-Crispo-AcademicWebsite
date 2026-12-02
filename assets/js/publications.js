@@ -172,7 +172,6 @@
     var bits = [];
     if (v) { bits.push(v); }
     if (b.volume) { bits.push('vol. ' + b.volume); }
-    if (b.first_page) { bits.push('pp. ' + b.first_page + (b.last_page && b.last_page !== b.first_page ? '–' + b.last_page : '')); }
     return bits.join(', ');
   }
 

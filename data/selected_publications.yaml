@@ -1,22 +1,21 @@
 # SELECTED PUBLICATIONS — shown on the home page and the Publications page, in this order (newest first).
-# Includes all of Bruno Crispo's papers at CCS (2026), USENIX Security, WWW and ACSAC.
 #   authors: Markdown; wrap Bruno Crispo in **bold**
-#   venue:   conference or journal, year, pages
+#   venue:   conference or journal, year (no page numbers)
 #   award:   optional, shown in bold after the venue (e.g. Honorable Mention)
 #   url:     DOI link or publisher page
 - authors: "A. Jacobs, C. Ramponi, J. Roels, **B. Crispo**, S. Vlasceanu, M. Ammar, S. Volckaert"
   title: "N00B: Bounds Checking for the Masses"
-  venue: "ACM Conference on Computer and Communications Security (CCS), 2026, pp. 3474–3488"
+  venue: "ACM Conference on Computer and Communications Security (CCS), 2026"
   url: "https://doi.org/10.1145/3830454.3832664"
 
 - authors: "C. Ramponi, A. Jacobs, L. Dell'Eva, S. Volckaert, S. Vlasceanu, M. Ammar, **B. Crispo**"
   title: "Mitigating Code Injection Attacks on Modern GPUs"
-  venue: "ACM Conference on Computer and Communications Security (CCS), 2026, pp. 3489–3503"
+  venue: "ACM Conference on Computer and Communications Security (CCS), 2026"
   url: "https://doi.org/10.1145/3830454.3832680"
 
 - authors: "T. Innocenti, M. Golinelli, K. Onarlioğlu, S. A. Mirheidari, **B. Crispo**, E. Kirda"
   title: "OAuth 2.0 Redirect URI Validation Falls Short, Literally"
-  venue: "Annual Computer Security Applications Conference (ACSAC), 2023, pp. 256–267"
+  venue: "Annual Computer Security Applications Conference (ACSAC), 2023"
   url: "https://doi.org/10.1145/3627106.3627140"
 
 - authors: "S. A. Mirheidari, M. Golinelli, K. Onarlioglu, E. Kirda, **B. Crispo**"
@@ -36,26 +35,16 @@
 
 - authors: "M. Ammar, **B. Crispo**"
   title: "Verify&Revive: Secure Detection and Recovery of Compromised Low-end Embedded Devices"
-  venue: "Annual Computer Security Applications Conference (ACSAC), 2020, pp. 717–732"
+  venue: "Annual Computer Security Applications Conference (ACSAC), 2020"
   url: "https://doi.org/10.1145/3427228.3427253"
 
 - authors: "S. Arshad, S. A. Mirheidari, T. Lauinger, **B. Crispo**, E. Kirda, W. Robertson"
   title: "Large-Scale Analysis of Style Injection by Relative Path Overwrite"
-  venue: "The Web Conference (WWW), 2018, pp. 237–246"
+  venue: "The Web Conference (WWW), 2018"
   award: "Honorable Mention"
   url: "https://doi.org/10.1145/3178876.3186090"
 
 - authors: "M. Ammar, G. Russello, **B. Crispo**"
   title: "Internet of Things: A survey on the security of IoT frameworks"
-  venue: "Journal of Information Security and Applications 38, 2018, pp. 8–27"
+  venue: "Journal of Information Security and Applications 38, 2018"
   url: "https://doi.org/10.1016/j.jisa.2017.11.002"
-
-- authors: "A. Herzberg, H. Shulman, **B. Crispo**"
-  title: "Less is More: Cipher-Suite Negotiation for DNSSEC"
-  venue: "Annual Computer Security Applications Conference (ACSAC), 2014, pp. 346–355"
-  url: "https://doi.org/10.1145/2664243.2664283"
-
-- authors: "I. Ion, B. Dragovic, **B. Crispo**"
-  title: "Extending the Java Virtual Machine to Enforce Fine-Grained Security Policies in Mobile Devices"
-  venue: "Annual Computer Security Applications Conference (ACSAC), 2007, pp. 233–242"
-  url: "https://doi.org/10.1109/acsac.2007.36"
