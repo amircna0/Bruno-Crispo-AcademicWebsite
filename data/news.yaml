@@ -6,7 +6,7 @@
 #   pinned: true -> shaded box with a PINNED badge, always shown first (no date needed)
 #
 # Style, so all items read the same way:
-#   - one or two short sentences; no conference dates or locations
+#   - one or two short sentences; no conference dates or locations, except for an upcoming talk by Bruno
 #   - papers:  Our paper [Title](link) has been published at the Full Conference Name (ABBR YEAR).
 #              Our paper [Title](link) has been published in the journal Name.
 #   - venues:  "Full name (ABBR YEAR)", e.g. ACM Conference on Computer and Communications Security (CCS 2026)
@@ -17,10 +17,17 @@
     We are always looking for strong candidates for PhD, junior and senior researcher, and professor positions.
     [Send an email](mailto:bruno.crispo@unitn.it).
 
-- date: "2026-12-07"
+- date: "2026-12-11"
   when: "Dec 2026 · ACSAC"
   text: >-
-    Our paper “When POST Becomes GET: Investigating HTTP Method Interchangeability and Its Security Implications”
+    Bruno Crispo will present at the
+    [Annual Computer Security Applications Conference (ACSAC 2026)](https://www.openconf.org/acsac2026/modules/request.php?module=oc_program&action=program.php&p=program)
+    in Los Angeles, California, on 11 December 2026.
+
+- date: "2026-09-08"
+  when: "Sep 2026 · ACSAC"
+  text: >-
+    Our paper [When POST Becomes GET: Investigating HTTP Method Interchangeability and Its Security Implications](https://arxiv.org/abs/2610.37474)
     has been accepted at the
     [Annual Computer Security Applications Conference (ACSAC 2026)](https://www.acsac.org/2026/program/papers/).
 
@@ -51,6 +58,12 @@
   text: >-
     Bruno Crispo co-organised the Dagstuhl Seminar
     [Security and Privacy of Current and Emerging IoT Devices and Systems](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/24312).
+
+- date: "2024-06-24"
+  when: "Jun 2024 · RAID"
+  text: >-
+    Our paper [Hidden Web Caches Discovery](https://doi.org/10.1145/3678890.3678931)
+    has been accepted at the International Symposium on Research in Attacks, Intrusions and Defenses (RAID 2024).
 
 - date: "2024-01-08"
   when: "Jan 2024 · NeCS PhD Winter School"

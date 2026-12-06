@@ -13,6 +13,11 @@
   venue: "ACM Conference on Computer and Communications Security (CCS), 2026"
   url: "https://doi.org/10.1145/3830454.3832680"
 
+- authors: "M. Golinelli, **B. Crispo**"
+  title: "Hidden Web Caches Discovery"
+  venue: "International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2024"
+  url: "https://doi.org/10.1145/3678890.3678931"
+
 - authors: "T. Innocenti, M. Golinelli, K. Onarlioğlu, S. A. Mirheidari, **B. Crispo**, E. Kirda"
   title: "OAuth 2.0 Redirect URI Validation Falls Short, Literally"
   venue: "Annual Computer Security Applications Conference (ACSAC), 2023"
@@ -37,6 +42,11 @@
   title: "Verify&Revive: Secure Detection and Recovery of Compromised Low-end Embedded Devices"
   venue: "Annual Computer Security Applications Conference (ACSAC), 2020"
   url: "https://doi.org/10.1145/3427228.3427253"
+
+- authors: "M. Salehi, D. Hughes, **B. Crispo**"
+  title: "μSBS: Static Binary Sanitization of Bare-metal Embedded Devices for Fault Observability"
+  venue: "International Symposium on Research in Attacks, Intrusions and Defenses (RAID), 2020"
+  url: "https://www.usenix.org/conference/raid2020/presentation/salehi"
 
 - authors: "S. Arshad, S. A. Mirheidari, T. Lauinger, **B. Crispo**, E. Kirda, W. Robertson"
   title: "Large-Scale Analysis of Style Injection by Relative Path Overwrite"
