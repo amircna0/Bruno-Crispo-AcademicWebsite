@@ -1,122 +1,134 @@
-# NEWS — the home page shows the pinned item and the 6 most recent items; the News page shows them all.
+# NEWS — the home page shows the pinned item and the 8 most recent items; the News page shows them all.
 # The page sorts the items by "date" automatically, newest first, so new items can go anywhere in this file.
 #   date:   year-month (or year-month-day) used only for sorting, e.g. 2025-01
-#   when:   the small label shown above the text
+#   when:   the small label shown above the text: "Mon YYYY · Venue or organisation"
 #   text:   Markdown: [link text](https://...) and **bold**
 #   pinned: true -> shaded box with a PINNED badge, always shown first (no date needed)
+#
+# Style, so all items read the same way:
+#   - one or two short sentences; no conference dates or locations
+#   - papers:  Our paper [Title](link) has been published at the Full Conference Name (ABBR YEAR).
+#              Our paper [Title](link) has been published in the journal Name.
+#   - venues:  "Full name (ABBR YEAR)", e.g. ACM Conference on Computer and Communications Security (CCS 2026)
 - pinned: true
-  when: "Open positions · I am hiring"
+  when: "Open positions · We are hiring"
   text: >-
-    Interested in doing research on **system security, Internet of Things, trust technology or web security**?
-    [Send an email](mailto:bruno.crispo@unitn.it). Bruno Crispo is always looking for good candidates for PhD,
-    junior or senior researcher positions, and also as a professor.
+    Interested in research on **systems security, the Internet of Things, trust technologies or web security**?
+    We are always looking for strong candidates for PhD, junior and senior researcher, and professor positions.
+    [Send an email](mailto:bruno.crispo@unitn.it).
 
 - date: "2026-12-07"
   when: "Dec 2026 · ACSAC"
   text: >-
     Our paper “When POST Becomes GET: Investigating HTTP Method Interchangeability and Its Security Implications”
-    has been accepted at the [Annual Computer Security Applications Conference (ACSAC 2026)](https://www.acsac.org/2026/program/papers/),
-    Los Angeles, USA, 7–11 December 2026.
+    has been accepted at the
+    [Annual Computer Security Applications Conference (ACSAC 2026)](https://www.acsac.org/2026/program/papers/).
 
-- date: "2026-11-15"
+- date: "2026-11-14"
   when: "Nov 2026 · ACM CCS"
   text: >-
-    Our papers [N00B: Bounds Checking for the Masses](https://doi.org/10.1145/3830454.3832664) and
-    [Mitigating Code Injection Attacks on Modern GPUs](https://doi.org/10.1145/3830454.3832680)
-    have been published in the proceedings of the
+    Our paper [Mitigating Code Injection Attacks on Modern GPUs](https://doi.org/10.1145/3830454.3832680)
+    has been published at the
+    [ACM Conference on Computer and Communications Security (CCS 2026)](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html).
+
+- date: "2026-11-14"
+  when: "Nov 2026 · ACM CCS"
+  text: >-
+    Our paper [N00B: Bounds Checking for the Masses](https://doi.org/10.1145/3830454.3832664)
+    has been published at the
     [ACM Conference on Computer and Communications Security (CCS 2026)](https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html).
 
 - date: "2025-01"
-  when: "Jan 2025 · OAuth RFC 9700"
+  when: "Jan 2025 · IETF RFC 9700"
   text: >-
-    Our 2023 ACSAC research,
-    [OAuth 2.0 Redirect URI Validation Falls Short, Literally](https://doi.org/10.1145/3627106.3627140),
-    has been acknowledged by the OAuth standards community, resulting in an update to the
-    [RFC 9700 standard, “Best Current Practice for OAuth 2.0 Security”](https://www.rfc-editor.org/rfc/rfc9700.html),
-    clarifying the security requirement around OAuth URI validation, published in January 2025.
+    Our ACSAC 2023 paper
+    [OAuth 2.0 Redirect URI Validation Falls Short, Literally](https://doi.org/10.1145/3627106.3627140)
+    contributed to [RFC 9700, “Best Current Practice for OAuth 2.0 Security”](https://www.rfc-editor.org/rfc/rfc9700.html),
+    which clarifies how OAuth redirect URIs must be validated.
 
 - date: "2024-07-28"
-  when: "Jul 2024 · Dagstuhl Seminar 24312"
+  when: "Jul 2024 · Dagstuhl Seminar"
   text: >-
-    Together with colleagues, Bruno Crispo is organising a Dagstuhl Seminar on the
-    [Security and Privacy of Current and Emerging IoT Devices and Systems](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/24312),
-    28 July – 2 August 2024.
+    Bruno Crispo co-organised the Dagstuhl Seminar
+    [Security and Privacy of Current and Emerging IoT Devices and Systems](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/24312).
 
 - date: "2024-01-08"
-  when: "Jan 2024 · Event"
+  when: "Jan 2024 · NeCS PhD Winter School"
   text: >-
-    The seventh [NeCS PhD Winter School](https://necs-winterschool.disi.unitn.it/) takes place
-    from 8 to 12 January 2024, with a prestigious list of speakers.
-
-- date: "2023-12"
-  when: "Dec 2023 · ACSAC"
-  text: >-
-    [OAuth 2.0 Redirect URI Validation Falls Short, Literally](https://doi.org/10.1145/3627106.3627140)
-    presented at ACSAC 2023; the work caught the attention of the group working on the standard.
+    Bruno Crispo served as General Chair of the seventh
+    [NeCS PhD Winter School](https://necs-winterschool.disi.unitn.it/), which featured leading speakers in cybersecurity.
 
 - date: "2023-07"
   when: "Jul 2023 · IEEE ISCC"
   text: >-
-    [AppBox: A Black-Box Application Sandboxing Technique for Mobile App Management Solutions](https://ieeexplore.ieee.org/abstract/document/10217861)
+    Our paper
+    [AppBox: A Black-Box Application Sandboxing Technique for Mobile App Management Solutions](https://doi.org/10.1109/ISCC58397.2023.10217861)
+    has been published at the IEEE Symposium on Computers and Communications (ISCC 2023).
 
 - date: "2023-02"
   when: "Feb 2023 · Pattern Recognition"
   text: >-
-    A Survey of Human-Computer Interaction (HCI) & Natural Habits-based Behavioural Biometric Modalities
-    for User Recognition Schemes
+    Our survey
+    [A Survey of Human-Computer Interaction (HCI) & Natural Habits-based Behavioural Biometric Modalities for User Recognition Schemes](https://doi.org/10.1016/j.patcog.2023.109453)
+    has been published in the journal Pattern Recognition.
 
 - date: "2022-11"
-  when: "Nov 2022 · Startup"
+  when: "Nov 2022 · Security Embedded"
   text: >-
-    [Security Embedded](https://www.securityembedded.it/) has been founded: an innovative startup offering
-    services and products for IIoT and OT security, showcased at
-    [Prototypes for Humanity](https://www.prototypesforhumanity.com/) in November 2022.
-
-- date: "2020-08"
-  when: "Aug 2020 · Pwnie Awards"
-  text: >-
-    Our USENIX paper [Cached and Confused: Web Cache Deception in the Wild](https://pwnies.com/web-cache-deception-in-the-wild/)
-    was nominated for the Most Innovative Research Pwnie Award 2020.
-
-- date: "2020-03"
-  when: "Mar 2020 · WhiteHat Security"
-  text: >-
-    Our USENIX Security paper introducing novel web hacking techniques,
-    [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari),
-    has been listed as one of the
-    [Top 10 Application Vulnerabilities of 2019](https://web.archive.org/web/20220518025325/https://www.whitehatsec.com/blog/top-10-application-vulnerabilities-of-2019/)
-    by WhiteHat Security, March 2020.
-
-- date: "2020-02"
-  when: "Feb 2020 · PortSwigger"
-  text: >-
-    Our research [Cached and Confused](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
-    led to an award as the
-    [Top Web Hacking Technique of 2019](https://portswigger.net/research/top-10-web-hacking-techniques-of-2019)
-    by hacking community and PortSwigger panel votes, February 2020.
-
-- date: "2018-04"
-  when: "Apr 2018 · WWW · Honorable Mention"
-  text: >-
-    Our paper [Large-Scale Analysis of Style Injection by Relative Path Overwrite](https://doi.org/10.1145/3178876.3186090)
-    received an **Honorable Mention** at
-    [The Web Conference 2018 (WWW)](https://archives.iw3c2.org/www2018/program/security-and-privacy).
+    [Security Embedded](https://www.securityembedded.it/), a new startup offering products and services for
+    industrial IoT (IIoT) and operational technology (OT) security, was showcased at
+    [Prototypes for Humanity](https://www.prototypesforhumanity.com/).
 
 - date: "2022-08"
   when: "Aug 2022 · USENIX Security"
   text: >-
-    Two papers at the [USENIX Security Symposium 2022](https://www.usenix.org/conference/usenixsecurity22):
-    [Web Cache Deception Escalates!](https://www.usenix.org/conference/usenixsecurity22/presentation/mirheidari) and
-    [PISTIS: Trusted Computing Architecture for Low-end Embedded Systems](https://www.usenix.org/conference/usenixsecurity22/presentation/grisafi).
+    Our papers [Web Cache Deception Escalates!](https://www.usenix.org/conference/usenixsecurity22/presentation/mirheidari) and
+    [PISTIS: Trusted Computing Architecture for Low-end Embedded Systems](https://www.usenix.org/conference/usenixsecurity22/presentation/grisafi)
+    have been published at the [USENIX Security Symposium (USENIX Security 2022)](https://www.usenix.org/conference/usenixsecurity22).
 
 - date: "2020-12"
   when: "Dec 2020 · ACSAC"
   text: >-
     Our paper [Verify&Revive: Secure Detection and Recovery of Compromised Low-end Embedded Devices](https://doi.org/10.1145/3427228.3427253)
-    was published at the Annual Computer Security Applications Conference (ACSAC 2020).
+    has been published at the Annual Computer Security Applications Conference (ACSAC 2020).
+
+- date: "2020-11"
+  when: "Nov 2020 · CSAW"
+  text: >-
+    Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
+    was selected as a finalist for the Best Applied Research Award (Europe track) at
+    [CSAW 2020](https://esisar.grenoble-inp.fr/en/about/csaw20-the-results), a major international cybersecurity competition hosted by NYU.
 
 - date: "2020-08-01"
   when: "Aug 2020 · USENIX Security"
   text: >-
     Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
-    was published at the [USENIX Security Symposium 2020](https://www.usenix.org/conference/usenixsecurity20).
+    has been published at the [USENIX Security Symposium (USENIX Security 2020)](https://www.usenix.org/conference/usenixsecurity20).
+
+- date: "2020-08"
+  when: "Aug 2020 · Pwnie Awards"
+  text: >-
+    Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
+    was nominated for the [Pwnie Award for Most Innovative Research](https://pwnies.com/web-cache-deception-in-the-wild/).
+
+- date: "2020-03"
+  when: "Mar 2020 · WhiteHat Security"
+  text: >-
+    Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
+    was listed among the
+    [Top 10 Application Vulnerabilities of 2019](https://web.archive.org/web/20220518025325/https://www.whitehatsec.com/blog/top-10-application-vulnerabilities-of-2019/)
+    by WhiteHat Security.
+
+- date: "2020-02"
+  when: "Feb 2020 · PortSwigger"
+  text: >-
+    Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
+    was voted the [Top Web Hacking Technique of 2019](https://portswigger.net/research/top-10-web-hacking-techniques-of-2019)
+    by the security community and an expert panel at PortSwigger.
+
+- date: "2018-04"
+  when: "Apr 2018 · WWW"
+  text: >-
+    Our paper [Large-Scale Analysis of Style Injection by Relative Path Overwrite](https://doi.org/10.1145/3178876.3186090)
+    received an **Honorable Mention** at
+    [The Web Conference (WWW 2018)](https://archives.iw3c2.org/www2018/program/security-and-privacy).
