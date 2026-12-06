@@ -1,4 +1,4 @@
-# NEWS — shown on the home page.
+# NEWS — the home page shows the pinned item and the 6 most recent items; the News page shows them all.
 # The page sorts the items by "date" automatically, newest first, so new items can go anywhere in this file.
 #   date:   year-month (or year-month-day) used only for sorting, e.g. 2025-01
 #   when:   the small label shown above the text
@@ -120,9 +120,3 @@
   text: >-
     Our paper [Cached and Confused: Web Cache Deception in the Wild](https://www.usenix.org/conference/usenixsecurity20/presentation/mirheidari)
     was published at the [USENIX Security Symposium 2020](https://www.usenix.org/conference/usenixsecurity20).
-
-- date: "1997-04"
-  when: "Apr 1997 · ACM CCS"
-  text: >-
-    Our paper [Proactive Password Checking with Decision Trees](https://doi.org/10.1145/266420.266437)
-    was published at the ACM Conference on Computer and Communications Security (CCS 1997).

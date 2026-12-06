@@ -1,0 +1,11 @@
+{{- /* News list. Call with (dict "limit" N): pinned items first, then the newest N dated items (0 = all). */ -}}
+{{- $items := sort (where site.Data.news "pinned" "!=" true) "date" "desc" -}}
+{{- with .limit }}{{ $items = first . $items }}{{ end -}}
+<ul class="news">
+{{- range where site.Data.news "pinned" true }}
+<li class="pinned"><div class="when"><span class="badge">PINNED</span><br>{{ .when }}</div><p>{{ .text | markdownify }}</p></li>
+{{- end }}
+{{- range $items }}
+<li><div class="when">{{ .when }}</div><p>{{ .text | markdownify }}</p></li>
+{{- end }}
+</ul>

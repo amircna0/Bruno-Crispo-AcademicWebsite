@@ -10,16 +10,11 @@
 
 <div class="homenav">{{ partial "menu.html" . }}</div>
 
-<section class="section" id="news"><div class="sectionhead"><h2>News</h2></div>
-<ul class="news">
-{{- /* pinned items first, then the rest sorted by their "date" field, newest first */ -}}
-{{- range where site.Data.news "pinned" true }}
-<li class="pinned"><div class="when"><span class="badge">PINNED</span><br>{{ .when }}</div><p>{{ .text | markdownify }}</p></li>
-{{- end }}
-{{- range sort (where site.Data.news "pinned" "!=" true) "date" "desc" }}
-<li><div class="when">{{ .when }}</div><p>{{ .text | markdownify }}</p></li>
-{{- end }}
-</ul></section>
+<section class="section" id="news"><div class="sectionhead"><h2>News</h2>
+<a class="smalllink" href="{{ "news/" | relURL }}">All news →</a></div>
+{{- /* pinned item, then the 6 most recent items; the News page shows them all */ -}}
+{{ partial "news-list.html" (dict "limit" 6) }}
+</section>
 
 <section class="section" id="papers"><div class="sectionhead"><h2>Selected publications</h2>
 <a class="smalllink" href="{{ "publications/" | relURL }}">All publications →</a></div>

@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ partial "pagehead.html" . }}
+<div class="bodycontent">
+<section class="section">
+{{ partial "news-list.html" (dict "limit" 0) }}
+</section>
+</div>
+{{ end }}

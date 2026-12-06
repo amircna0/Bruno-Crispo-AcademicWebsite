@@ -18,6 +18,10 @@ disableKinds = ["RSS", "sitemap", "taxonomy", "term"]
   pageRef = "/publications"
   weight = 30
 [[menus.main]]
+  name = "News"
+  pageRef = "/news"
+  weight = 15
+[[menus.main]]
   name = "Mentorship"
   pageRef = "/mentorship"
   weight = 40
