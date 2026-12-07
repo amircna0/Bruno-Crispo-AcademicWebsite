@@ -11,16 +11,16 @@
 #              Our paper [Title](link) has been published in the journal Name.
 #   - venues:  "Full name (ABBR YEAR)", e.g. ACM Conference on Computer and Communications Security (CCS 2026)
 - pinned: true
-  when: "Open positions · We are hiring"
+  when: "Open positions · I am hiring"
   text: >-
     Interested in research on **systems security, the Internet of Things, trust technologies or web security**?
-    We are always looking for strong candidates for PhD, junior and senior researcher, and professor positions.
+    I am always looking for strong candidates for PhD, junior and senior researcher, and professor positions.
     [Send an email](mailto:bruno.crispo@unitn.it).
 
 - date: "2026-12-11"
   when: "Dec 2026 · ACSAC"
   text: >-
-    Bruno Crispo will present at the
+    I will present at the
     [Annual Computer Security Applications Conference (ACSAC 2026)](https://www.openconf.org/acsac2026/modules/request.php?module=oc_program&action=program.php&p=program)
     in Los Angeles, California, on 11 December 2026.
 
@@ -56,7 +56,7 @@
 - date: "2024-07-28"
   when: "Jul 2024 · Dagstuhl Seminar"
   text: >-
-    Bruno Crispo co-organised the Dagstuhl Seminar
+    I co-organised the Dagstuhl Seminar
     [Security and Privacy of Current and Emerging IoT Devices and Systems](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/24312).
 
 - date: "2024-06-24"
@@ -68,7 +68,7 @@
 - date: "2024-01-08"
   when: "Jan 2024 · NeCS PhD Winter School"
   text: >-
-    Bruno Crispo served as General Chair of the seventh
+    I served as General Chair of the seventh
     [NeCS PhD Winter School](https://necs-winterschool.disi.unitn.it/), which featured leading speakers in cybersecurity.
 
 - date: "2023-07"
