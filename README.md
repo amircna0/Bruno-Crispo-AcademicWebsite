@@ -4,6 +4,8 @@ A modern, lightweight website for Prof. Bruno Crispo (Department of Information 
 Computer Science, University of Trento), migrated from the original page at
 [disi.unitn.it/~crispo](https://disi.unitn.it/~crispo/) and built with [Hugo](https://gohugo.io/).
 
+**Publishing on GitHub Pages:** see [GITHUB-PAGES-SETUP.md](GITHUB-PAGES-SETUP.md) for the step-by-step guide.
+
 ## What's on the site
 
 - **Home** – profile with a Google Scholar link, news with a pinned open-positions notice, research
